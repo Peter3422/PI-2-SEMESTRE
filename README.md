@@ -1,3 +1,7 @@
+> **Sobre este fork:** projeto acadêmico em grupo — Projeto Integrador do 2º semestre de ADS na FATEC, desenvolvido em grupo por Eduardo da Silva Stoco, Gabriel Munhoz Peterlini e Thales de Souza Pereira. O repositório original do grupo é [Thales2008/PI-2-SEMESTRE](https://github.com/Thales2008/PI-2-SEMESTRE); este fork é a cópia de portfólio do Gabriel. O conteúdo abaixo é o README original do grupo, preservado sem alterações.
+
+---
+
 # PI-2-SEMESTRE
 
 # Savi Mare Sociale
